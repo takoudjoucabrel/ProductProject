@@ -1,0 +1,17 @@
+ {% extends 'index.html' %}
+ {% block content %}
+ 
+ {% for produit in produits %}
+   <div>
+        <div> {{ produit.image}}</div>
+        <div>
+            <p> {{produit.name}}</p>
+            <a href=" {% url 'detail' %}">show more</a>
+        </div>
+   </div>
+    
+ {% endfor %}
+    
+        
+    {% endblock %}
+        

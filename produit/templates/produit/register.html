@@ -1,0 +1,21 @@
+ {% load static %}
+ {% load tailwind_tags %}
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% tailwind_css %}
+    <title>register</title>
+ </head>
+ <body>
+    <section class=" bg-blue-700 p-5 border-spacing-5 h-30 w-30 flex items-center">
+        <form action="">
+            {% csrf_token %}
+            <div><label for="username">username</label><input type="text" name="username" placeholder="enter your username"></div>
+            <div><label for="password">password</label><input type="password" name="password1" placeholder="enter your password" ></div>
+            <div> <label for="password">password</label><input type="password" name="password2" placeholder="confirm a password" ></div>
+        </form>
+    </section>
+ </body>
+ </html>

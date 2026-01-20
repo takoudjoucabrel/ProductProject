@@ -1,0 +1,20 @@
+ {% load static %}
+ {% load tailwind_tags %}
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% tailwind_css %}
+    <title>login</title>
+ </head>
+ <body>
+    <section class="m-5 bg-blue-700 p-5">
+        <form action="">
+            {% csrf_token %}
+         <div><label for="username">username</label><input type="text" name="username" placeholder="enter your username"></div>
+         <div><label for="password">password</label><input type="password" name="username" placeholder="enter your passw" ></div>
+        </form>
+    </section>
+ </body>
+ </html>

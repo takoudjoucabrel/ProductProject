@@ -1,0 +1,16 @@
+{% extends "index.html" %}
+
+{% block content %}
+
+<section>
+    <div> {{ produit.image}}</div>
+    <div>
+        <p> {{produit.description}}</p>
+        <p>{{produit.price}}</p>
+        <p>{{produit.name}}</p>
+    </div>
+     <a href="{% url 'index' %}">retour</a>
+</section>
+    
+{% endblock %}
+    
